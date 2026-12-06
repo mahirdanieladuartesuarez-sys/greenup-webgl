@@ -18,10 +18,10 @@
     <main id="main-content">
     <h1 class="sr-only">GreenUp: a 2D platformer about sustainability</h1>
     <p class="sr-only">
-      Sort waste in the white (recyclable) and green (organic) bins, repair the leaking pipe
-      in three steps, and plant the tree to reach 100 percent sustainability. Avoid the spikes.
-      Move with A and D or the arrow keys, jump with Space, W or the up arrow, interact with E or Enter,
-      and press R to restart after the level ends. Game messages are announced by your screen reader.
+      Pick up the waste on the street with E or Enter and carry it to the white bin (plastic, glass, paper) or the green bin (organic).
+      Repair the leaking pipe in three steps with keys 1, 2 and 3. Plant the sapling, then water it. Avoid the spikes.
+      Move with A and D or the arrow keys, jump with Space, W or the up arrow, drop what you carry with Q,
+      turn the timer off or on with T, and press R to restart after the level ends. Game messages are announced by your screen reader.
     </p>
     <div id="sr-live" class="sr-only" role="log" aria-live="polite" aria-relevant="additions"></div>
     <div id="unity-container" class="unity-desktop">
@@ -75,11 +75,11 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/GreenUp_WebGL_v6.loader.js";
+      var loaderUrl = buildUrl + "/GreenUp_WebGL_v7.loader.js";
       var config = {
-        dataUrl: buildUrl + "/GreenUp_WebGL_v6.data",
-        frameworkUrl: buildUrl + "/GreenUp_WebGL_v6.framework.js",
-        codeUrl: buildUrl + "/GreenUp_WebGL_v6.wasm",
+        dataUrl: buildUrl + "/GreenUp_WebGL_v7.data",
+        frameworkUrl: buildUrl + "/GreenUp_WebGL_v7.framework.js",
+        codeUrl: buildUrl + "/GreenUp_WebGL_v7.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "GreenUp",
