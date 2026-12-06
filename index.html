@@ -3,13 +3,29 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity WebGL Player | GreenUp</title>
+    <title>GreenUp - 2D sustainability platformer</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
+    <style>
+      /* Visually hidden text that stays available to screen readers. */
+      .sr-only {
+        position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+        overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+      }
+    </style>
   </head>
   <body>
+    <main id="main-content">
+    <h1 class="sr-only">GreenUp: a 2D platformer about sustainability</h1>
+    <p class="sr-only">
+      Sort waste in the white (recyclable) and green (organic) bins, repair the leaking pipe
+      in three steps, and plant the tree to reach 100 percent sustainability. Avoid the spikes.
+      Move with A and D or the arrow keys, jump with Space, W or the up arrow, interact with E or Enter,
+      and press R to restart after the level ends. Game messages are announced by your screen reader.
+    </p>
+    <div id="sr-live" class="sr-only" role="log" aria-live="polite" aria-relevant="additions"></div>
     <div id="unity-container" class="unity-desktop">
-      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
+      <canvas id="unity-canvas" width=960 height=600 tabindex="0" role="application" aria-label="GreenUp game area"></canvas>
       <div id="unity-loading-bar">
         <div id="unity-logo"></div>
         <div id="unity-progress-bar-empty">
@@ -23,6 +39,8 @@
         <div id="unity-build-title">GreenUp</div>
       </div>
     </div>
+    </main>
+    <noscript>GreenUp needs JavaScript and WebGL to run.</noscript>
     <script>
 
       var container = document.querySelector("#unity-container");
@@ -57,11 +75,11 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/GreenUp_WebGL_v5.loader.js";
+      var loaderUrl = buildUrl + "/GreenUp_WebGL_v6.loader.js";
       var config = {
-        dataUrl: buildUrl + "/GreenUp_WebGL_v5.data",
-        frameworkUrl: buildUrl + "/GreenUp_WebGL_v5.framework.js",
-        codeUrl: buildUrl + "/GreenUp_WebGL_v5.wasm",
+        dataUrl: buildUrl + "/GreenUp_WebGL_v6.data",
+        frameworkUrl: buildUrl + "/GreenUp_WebGL_v6.framework.js",
+        codeUrl: buildUrl + "/GreenUp_WebGL_v6.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
         productName: "GreenUp",
